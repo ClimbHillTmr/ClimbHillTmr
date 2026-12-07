@@ -30,7 +30,8 @@
 
 ### Open Source · 开源项目
 
-- **[windows-rig-mcp](https://github.com/ClimbHillTmr/windows-rig-mcp)** — Self-hosted MCP server for Windows test rigs over Tailscale (`Codex` / `Claude Code`, Tier 1 read-only default, operator panel).
+- **[InkWave](https://github.com/ClimbHillTmr/inkwave)** (`v0.2.0` · [Live Demo](https://climbhilltmr.github.io/inkwave/)) — Clean-room "WaveDrom for Piezo Inkjet": bidirectional JSON5 & draggable canvas editor, Bogy–Talke 1D acoustic & Helmholtz LEM simulator, DRC linter, and publication-grade SVG/PDF/SPICE/AWG exports (`TypeScript`, zero-DOM `@inkwave/cli`).
+- **[windows-rig-mcp](https://github.com/ClimbHillTmr/windows-rig-mcp)** — Self-hosted MCP server for Windows test rigs over Tailscale or LAN/VPN (`Codex` / `Claude Code`, Tier 1 read-only default, `rig1:` connect codes, `Doctor.cmd`, rollback-safe upgrades, and operator panel).
 - **[Medical Research Harness](https://github.com/ClimbHillTmr/Helper_for_Assessing_Risk_of_Bias_PROBAST)** (`v0.2.0`) — Zero-dependency Python CLI (`mrh`) & Agent Skill for PROBAST+AI clinical prediction provenance and leakage auditing.
 - **[dot-hermes-control](https://github.com/ClimbHillTmr/dot-hermes-control)** — Agent skill & bridge interface specification for auditable remote task orchestration.
 - **[climbhilltmr.github.io](https://climbhilltmr.github.io/)** — Bilingual academic homepage with solar day/night theme, searchable publications, and one-click BibTeX.
@@ -67,13 +68,14 @@
 
 <p>
   <img src="https://img.shields.io/badge/Python-205b6d?style=flat-square&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/PyTorch-3e6965?style=flat-square&logo=pytorch&logoColor=white" alt="PyTorch" />
-  <img src="https://img.shields.io/badge/SciPy_%2F_NumPy-506872?style=flat-square&logo=numpy&logoColor=white" alt="SciPy / NumPy" />
-  <img src="https://img.shields.io/badge/OpenCV_%2F_YOLO_%2F_SAM-205b6d?style=flat-square&logo=opencv&logoColor=white" alt="OpenCV / YOLO / SAM" />
-  <img src="https://img.shields.io/badge/FastAPI-3e6965?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
-  <img src="https://img.shields.io/badge/React-506872?style=flat-square&logo=react&logoColor=white" alt="React" />
-  <img src="https://img.shields.io/badge/Docker-205b6d?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
-  <img src="https://img.shields.io/badge/MCP_%2F_Tailscale-3e6965?style=flat-square" alt="MCP / Tailscale" />
+  <img src="https://img.shields.io/badge/TypeScript-3e6965?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/PyTorch-506872?style=flat-square&logo=pytorch&logoColor=white" alt="PyTorch" />
+  <img src="https://img.shields.io/badge/SciPy_%2F_NumPy-205b6d?style=flat-square&logo=numpy&logoColor=white" alt="SciPy / NumPy" />
+  <img src="https://img.shields.io/badge/OpenCV_%2F_YOLO_%2F_SAM-3e6965?style=flat-square&logo=opencv&logoColor=white" alt="OpenCV / YOLO / SAM" />
+  <img src="https://img.shields.io/badge/FastAPI-506872?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
+  <img src="https://img.shields.io/badge/React-205b6d?style=flat-square&logo=react&logoColor=white" alt="React" />
+  <img src="https://img.shields.io/badge/Docker-3e6965?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
+  <img src="https://img.shields.io/badge/MCP_%2F_Tailscale-506872?style=flat-square" alt="MCP / Tailscale" />
 </p>
 
 ---
