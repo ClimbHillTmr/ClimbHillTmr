@@ -12,7 +12,7 @@
 
 [![Homepage](https://img.shields.io/badge/Homepage-climbhilltmr.github.io-205b6d?style=flat-square)](https://climbhilltmr.github.io/)
 [![Publications](https://img.shields.io/badge/Publications-5_Papers_&_BibTeX-3e6965?style=flat-square)](https://climbhilltmr.github.io/#publications)
-[![Private R&D](https://img.shields.io/badge/R%26D-Private_Projects-506872?style=flat-square)](https://climbhilltmr.github.io/#private-rd)
+[![Private R&D](https://img.shields.io/badge/R&D-UV--NIL_&_Etching-506872?style=flat-square)](https://climbhilltmr.github.io/#private-rd)
 [![Email](https://img.shields.io/badge/Email-qig@muse.ai-765e4c?style=flat-square)](mailto:qig@muse.ai)
 
 </div>
@@ -30,7 +30,7 @@
 
 ### Open Source · 开源项目
 
-- **喷墨工具 / Inkjet Tools** <img src="project-mask.png" width="64" height="12" alt="已隐去 / Redacted"> — <img src="project-mask.png" width="152" height="12" alt="概述已隐去 / Summary redacted">
+- **Piezo Inkjet <img src="project-mask.png" width="72" height="14" alt="项目名称后半段已隐去 / Project name partially redacted">** — <img src="project-mask.png" width="320" height="14" alt="项目概述已隐去 / Project summary redacted">
 - **[windows-rig-mcp](https://github.com/ClimbHillTmr/windows-rig-mcp)** — Self-hosted MCP server for Windows test rigs over Tailscale or LAN/VPN (`Codex` / `Claude Code`, Tier 1 read-only default, `rig1:` connect codes, `Doctor.cmd`, rollback-safe upgrades, and operator panel).
 - **[Medical Research Harness](https://github.com/ClimbHillTmr/Helper_for_Assessing_Risk_of_Bias_PROBAST)** (`v0.2.0`) — Zero-dependency Python CLI (`mrh`) & Agent Skill for PROBAST+AI clinical prediction provenance and leakage auditing.
 - **[dot-hermes-control](https://github.com/ClimbHillTmr/dot-hermes-control)** — Agent skill & bridge interface specification for auditable remote task orchestration.
@@ -38,20 +38,29 @@
 
 ---
 
-### 私有研发项目 · Private R&D
+### Private / 私有研发项目 · Inkjet UV-NIL & Semiconductor Etching
 
-| 项目 / Project | 概述 / Summary |
-| :--- | :--- |
-| 物理建模 / Physical Modeling <img src="project-mask.png" width="64" height="12" alt="已隐去 / Redacted"> | <img src="project-mask.png" width="152" height="12" alt="概述已隐去 / Summary redacted"> |
-| 版图分析 / Layout Analysis <img src="project-mask.png" width="64" height="12" alt="已隐去 / Redacted"> | <img src="project-mask.png" width="152" height="12" alt="概述已隐去 / Summary redacted"> |
-| 工艺计算 / Process Computing <img src="project-mask.png" width="64" height="12" alt="已隐去 / Redacted"> | <img src="project-mask.png" width="152" height="12" alt="概述已隐去 / Summary redacted"> |
-| 工艺软件 / Process Software <img src="project-mask.png" width="64" height="12" alt="已隐去 / Redacted"> | <img src="project-mask.png" width="152" height="12" alt="概述已隐去 / Summary redacted"> |
-| 设备控制 / Equipment Control <img src="project-mask.png" width="64" height="12" alt="已隐去 / Redacted"> | <img src="project-mask.png" width="152" height="12" alt="概述已隐去 / Summary redacted"> |
-| 实验测量 / Experimental Measurement <img src="project-mask.png" width="64" height="12" alt="已隐去 / Redacted"> | <img src="project-mask.png" width="152" height="12" alt="概述已隐去 / Summary redacted"> |
-| 刻蚀建模 / Etching Modeling <img src="project-mask.png" width="64" height="12" alt="已隐去 / Redacted"> | <img src="project-mask.png" width="152" height="12" alt="概述已隐去 / Summary redacted"> |
-| 刻蚀优化 / Etching Optimization <img src="project-mask.png" width="64" height="12" alt="已隐去 / Redacted"> | <img src="project-mask.png" width="152" height="12" alt="概述已隐去 / Summary redacted"> |
+- **Inkjet UV-NIL Full-Stack (6 Private Repos)** — <img src="project-mask.png" width="320" height="14" alt="项目概述已隐去 / Project summary redacted">
+- **Semiconductor Dry Etching ML (2 Private Repos)** — <img src="project-mask.png" width="262" height="14" alt="项目概述已隐去 / Project summary redacted">
 
-技术交流 / Research inquiries · [qig@muse.ai](mailto:qig@muse.ai)
+<details>
+<summary><b>展开查看 8 个私有研发项目清单与进展 / View all 8 private R&D repos</b></summary>
+<br />
+
+| Track | Repository (`Private`) | Summary & Progress |
+| :--- | :--- | :--- |
+| **NIL 物理底座** | <img src="project-mask.png" width="118" height="14" alt="仓库名称已隐去 / Repository name redacted"> | <img src="project-mask.png" width="255" height="14" alt="概述和进展已隐去 / Summary and progress redacted"> |
+| **NIL 版图底座** | <img src="project-mask.png" width="62" height="14" alt="仓库名称已隐去 / Repository name redacted"> | <img src="project-mask.png" width="235" height="14" alt="概述和进展已隐去 / Summary and progress redacted"> |
+| **NIL 工艺原型** | <img src="project-mask.png" width="84" height="14" alt="仓库名称已隐去 / Repository name redacted"> | <img src="project-mask.png" width="245" height="14" alt="概述和进展已隐去 / Summary and progress redacted"> |
+| **NIL 全栈中台** | <img src="project-mask.png" width="112" height="14" alt="仓库名称已隐去 / Repository name redacted"> | <img src="project-mask.png" width="250" height="14" alt="概述和进展已隐去 / Summary and progress redacted"> |
+| **NIL 机台集成** | <img src="project-mask.png" width="106" height="14" alt="仓库名称已隐去 / Repository name redacted"> | <img src="project-mask.png" width="265" height="14" alt="概述和进展已隐去 / Summary and progress redacted"> |
+| **NIL 实验验证** | <img src="project-mask.png" width="120" height="14" alt="仓库名称已隐去 / Repository name redacted"> | <img src="project-mask.png" width="234" height="14" alt="概述和进展已隐去 / Summary and progress redacted"> |
+| **半导体刻蚀 I** | <img src="project-mask.png" width="102" height="14" alt="仓库名称已隐去 / Repository name redacted"> | <img src="project-mask.png" width="240" height="14" alt="概述和进展已隐去 / Summary and progress redacted"> |
+| **半导体刻蚀 II** | <img src="project-mask.png" width="132" height="14" alt="仓库名称已隐去 / Repository name redacted"> | <img src="project-mask.png" width="260" height="14" alt="概述和进展已隐去 / Summary and progress redacted"> |
+
+> Repositories are currently private (no public URLs). For collaboration or technical exchange, email **[qig@muse.ai](mailto:qig@muse.ai?subject=Technical%20Inquiry%20-%20NIL%20%2F%20Semiconductor%20R%26D)**.
+
+</details>
 
 ---
 
