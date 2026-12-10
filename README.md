@@ -23,20 +23,18 @@
 
 - **◎ Intelligent Sensing** — Temperature-modulated MEMS gas sensor arrays, physics-informed deep learning, and long-term drift recovery (*Advanced Science*, 2026, Co-First †).
 - **▧ Semiconductors & Physical Modeling** — Physical modeling, numerical computing, and statistical methods to study semiconductor manufacturing (*半导体工艺与物理建模：研究如何用物理建模、数值计算与统计方法分析半导体制造过程*), focusing on **inkjet UV-NIL** and **dry etching**.
-- **⌁ Clinical Machine Learning** — Clinical prediction and model validation in hemodialysis.
-- **⠿ Microfluidics & Research Systems** — Laboratory automation and research software.
+- **⌁ Clinical Machine Learning** — Longitudinal hemodialysis modeling under strict temporal causality, PROBAST+AI auditability, and multicenter validation.
+- **⠿ Microfluidics & Research Systems** — Droplet computer vision (`YOLO` / `SAM`), collision-free path planning, and verifiable lab infrastructure.
 
 ---
 
-### 开源项目 · Open Source
+### Open Source · 开源项目
 
-| 项目 / Project | 概述 / Summary |
-| :--- | :--- |
-| 喷墨工具 / Inkjet Tools <img src="project-mask.png" width="64" height="12" alt="已隐去 / Redacted"> | <img src="project-mask.png" width="152" height="12" alt="概述已隐去 / Summary redacted"> |
-| 设备测试工具 / Equipment Testing Tools <img src="project-mask.png" width="64" height="12" alt="已隐去 / Redacted"> | <img src="project-mask.png" width="152" height="12" alt="概述已隐去 / Summary redacted"> |
-| 临床研究工具 / Clinical Research Tools <img src="project-mask.png" width="64" height="12" alt="已隐去 / Redacted"> | <img src="project-mask.png" width="152" height="12" alt="概述已隐去 / Summary redacted"> |
-| 任务协作工具 / Task Coordination Tools <img src="project-mask.png" width="64" height="12" alt="已隐去 / Redacted"> | <img src="project-mask.png" width="152" height="12" alt="概述已隐去 / Summary redacted"> |
-| 学术主页 / Academic Homepage <img src="project-mask.png" width="64" height="12" alt="已隐去 / Redacted"> | <img src="project-mask.png" width="152" height="12" alt="概述已隐去 / Summary redacted"> |
+- **喷墨工具 / Inkjet Tools** <img src="project-mask.png" width="64" height="12" alt="已隐去 / Redacted"> — <img src="project-mask.png" width="152" height="12" alt="概述已隐去 / Summary redacted">
+- **[windows-rig-mcp](https://github.com/ClimbHillTmr/windows-rig-mcp)** — Self-hosted MCP server for Windows test rigs over Tailscale or LAN/VPN (`Codex` / `Claude Code`, Tier 1 read-only default, `rig1:` connect codes, `Doctor.cmd`, rollback-safe upgrades, and operator panel).
+- **[Medical Research Harness](https://github.com/ClimbHillTmr/Helper_for_Assessing_Risk_of_Bias_PROBAST)** (`v0.2.0`) — Zero-dependency Python CLI (`mrh`) & Agent Skill for PROBAST+AI clinical prediction provenance and leakage auditing.
+- **[dot-hermes-control](https://github.com/ClimbHillTmr/dot-hermes-control)** — Agent skill & bridge interface specification for auditable remote task orchestration.
+- **[climbhilltmr.github.io](https://climbhilltmr.github.io/)** — Bilingual academic homepage with solar day/night theme, searchable publications, and one-click BibTeX.
 
 ---
 
